@@ -1,0 +1,36 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Oswald", sans-serif;
+}
+
+.all-content {
+    height: 100vh;
+    width: 100%;
+    display: flex;
+}
+
+.left-side {
+    display: flex;
+    flex-direction: column;
+    width: 60%;
+    justify-content: center;
+}
+
+.right-side {
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    background-color: rgba(93, 93, 125, 0.8);
+}
+
+header {
+    align-items: flex-end;
+    gap: rem;
+}
+
+a {
+    text-decoration: none;
+    font-size: 2rem;
+}
